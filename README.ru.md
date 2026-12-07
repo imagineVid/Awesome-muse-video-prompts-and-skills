@@ -183,7 +183,7 @@ First-person night walk beside a half-frozen pond in falling snow, with warm lam
 |--------|-------|
 | Проверенные примеры | **9** |
 | Редакционный выбор | **5** |
-| Сгенерировано | **воскресенье, 6 декабря 2026 г. в 22:39:48 UTC** |
+| Сгенерировано | **понедельник, 7 декабря 2026 г. в 06:41:11 UTC** |
 
 </div>
 
@@ -695,6 +695,6 @@ First-person point of view strolling along the edge of a small half-frozen pond 
 **[Отправить проверенный пример](https://github.com/imagineVid/Awesome-muse-video-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Поставить звезду коллекции](https://github.com/imagineVid/Awesome-muse-video-prompts-and-skills)**
 
-<sub>Сгенерировано из версионируемых локальных данных 2026-12-06T22:39:48.245Z</sub>
+<sub>Сгенерировано из версионируемых локальных данных 2026-12-07T06:41:11.162Z</sub>
 
 </div>
