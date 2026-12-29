@@ -183,7 +183,7 @@ First-person night walk beside a half-frozen pond in falling snow, with warm lam
 |--------|-------|
 | Casos verificados | **9** |
 | Selección editorial | **5** |
-| Generado | **lunes, 28 de diciembre de 2026, 18:40:05 UTC** |
+| Generado | **martes, 29 de diciembre de 2026, 2:48:00 UTC** |
 
 </div>
 
@@ -695,6 +695,6 @@ El texto editorial y el código creados por ImagineVid están publicados bajo [C
 **[Envía un caso verificado](https://github.com/imagineVid/Awesome-muse-video-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Añade una estrella a la colección](https://github.com/imagineVid/Awesome-muse-video-prompts-and-skills)**
 
-<sub>Generado a partir de datos locales versionados el 2026-12-28T18:40:05.165Z</sub>
+<sub>Generado a partir de datos locales versionados el 2026-12-29T02:48:00.276Z</sub>
 
 </div>
